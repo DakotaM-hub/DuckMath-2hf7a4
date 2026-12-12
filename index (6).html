@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DuckMath Mirror</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🦆 DuckMath</div>
+    <input type="text" id="search-bar" placeholder="Search games..." autocomplete="off">
+    <button id="cloak-btn">Open in about:blank</button>
+  </header>
+
+  <main>
+    <div class="category-bar" id="category-bar">
+      <button class="cat-btn active" data-category="all">All</button>
+      <button class="cat-btn" data-category="action">Action</button>
+      <button class="cat-btn" data-category="puzzle">Puzzle</button>
+      <button class="cat-btn" data-category="sports">Sports</button>
+    </div>
+
+    <div class="game-grid" id="game-grid">
+      <p class="status-msg" id="status-msg">Loading games...</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="panic.js"></script>
+</body>
+</html>
