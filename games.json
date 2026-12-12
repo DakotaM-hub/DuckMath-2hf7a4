@@ -1,0 +1,30 @@
+[
+  {
+    "title": "2048",
+    "category": "puzzle",
+    "tags": "2048 puzzle math numbers tiles",
+    "path": "games/2048/index.html",
+    "image": "images/2048.png"
+  },
+  {
+    "title": "Slope",
+    "category": "action",
+    "tags": "slope runner 3d ball speed",
+    "path": "games/slope/index.html",
+    "image": "images/slope.png"
+  },
+  {
+    "title": "Retro Bowl",
+    "category": "sports",
+    "tags": "retro bowl football nfl sports",
+    "path": "games/retro-bowl/index.html",
+    "image": "images/retro-bowl.png"
+  },
+  {
+    "title": "Cookie Clicker",
+    "category": "puzzle",
+    "tags": "cookie clicker idle incremental strategy",
+    "path": "games/cookie-clicker/index.html",
+    "image": "images/cookie-clicker.png"
+  }
+]
